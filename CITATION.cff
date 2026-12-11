@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Advancing Brain Tumor Diagnosis: A Hybrid Approach Using Edge Detection and Deep Learning"
+authors:
+  - family-names: Vu
+    given-names: Ha Anh
+    orcid: "https://orcid.org/0009-0002-4921-9823"
+  - family-names: Vajda
+    given-names: Szilárd
+    orcid: "https://orcid.org/0000-0002-0717-9619"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Advancing Brain Tumor Diagnosis: A Hybrid Approach Using Edge Detection and Deep Learning"
+  authors:
+    - family-names: Vu
+      given-names: Ha Anh
+      orcid: "https://orcid.org/0009-0002-4921-9823"
+    - family-names: Vajda
+      given-names: Szilárd
+      orcid: "https://orcid.org/0000-0002-0717-9619"
+  collection-title: "Pattern Recognition. ICPR 2024"
+  collection-series: "Lecture Notes in Computer Science"
+  conference:
+    name: "27th International Conference on Pattern Recognition (ICPR 2024)"
+    city: Kolkata
+    country: IN
+    date-start: 2024-12-01
+    date-end: 2024-12-05
+  publisher:
+    name: "Springer Nature Switzerland"
+    city: Cham
+  start: 226
+  end: 241
+  year: 2025
+  doi: "10.1007/978-3-031-78201-5_15"
+  url: "https://link.springer.com/chapter/10.1007/978-3-031-78201-5_15"
