@@ -122,7 +122,7 @@ See the paper for the full comparison.
 ## Repository structure
 
 ```
-BrainTumor-EdgeDL/
+BrainTumor-EdgeDetection-DeepLearning/
 ├── braintumor/                 # Python package
 │   ├── config.py               # default hyper-parameters (Table 1, Sec. 4.3)
 │   ├── data.py                 # Figshare .mat reader, index.csv
@@ -150,8 +150,8 @@ BrainTumor-EdgeDL/
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/BrainTumor-EdgeDL.git
-cd BrainTumor-EdgeDL
+git clone https://github.com/<your-username>/BrainTumor-EdgeDetection-DeepLearning.git
+cd BrainTumor-EdgeDetection-DeepLearning
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
